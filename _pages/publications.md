@@ -10,7 +10,8 @@ author_profile: true
 
 ### Preprints
 
-1.	Bradley BA, Faulkner JAM, **Kuncar F**, Pajaro CA. Ground-motion simulation of multi-segment ruptures on the Alpine-Marlborough fault system.	Submitted to *Earthquake Spectra*.	[[Arxiv]](https://arxiv.org/abs/2610.33399)
+1.	Bradley BA, Cox BR, Rathje EM, **Kuncar F**, de la Torre CA. Modeling the salient physics of seismic site response: limits of current idealizations and an alternative prediction paradigm.	Submitted to *Earthquake Spectra*.	[[Arxiv]](https://arxiv.org/abs/2612.15888)
+2.	Bradley BA, Faulkner JAM, **Kuncar F**, Pajaro CA. Ground-motion simulation of multi-segment ruptures on the Alpine-Marlborough fault system.	Submitted to *Earthquake Spectra*.	[[Arxiv]](https://arxiv.org/abs/2610.33399)
 
 ### Journal Articles
 
