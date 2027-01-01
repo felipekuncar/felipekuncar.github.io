@@ -25,7 +25,7 @@ Our research has been highlighted by the [Natural Hazards Commission Toka Tū Ak
 
 ## News
 
-**31 December 2026** — Our paper, ["Hybrid broadband ground-motion simulation validation of moderate-magnitude subduction earthquakes in New Zealand"](https://onlinelibrary.wiley.com/doi/epdf/10.1002/esp4.70005), led by Michael Dupuis, has been published in [Earthquake Spectra](https://onlinelibrary.wiley.com/journal/19448201).
+**31 December 2026** — Our paper, ["Hybrid broadband ground-motion simulation validation of moderate-magnitude subduction earthquakes in New Zealand"](https://onlinelibrary.wiley.com/doi/10.1002/esp4.70156), led by Michael Dupuis, has been published in [Earthquake Spectra](https://onlinelibrary.wiley.com/journal/19448201).
 
 **12 December 2026** — Our new preprint, ["Modeling the salient physics of seismic site response: limits of current idealizations and an alternative prediction paradigm"](https://arxiv.org/abs/2612.15888), led by Brendon Bradley, is now available on arXiv.
 
